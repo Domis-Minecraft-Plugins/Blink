@@ -1,0 +1,38 @@
+name: Blink
+main: dev.domi.blink.Main
+version: 1.0
+api-version: 1.21
+author: domi-btnr
+
+commands:
+  add-warp:
+    permission: blink.warps.add
+    description: Adds a new warp at your current location.
+    aliases:
+      - set-warp
+  delete-warp:
+    permission: blink.warps.delete
+    description: Deletes an existing warp.
+    aliases:
+      - remove-warp
+  list-warps:
+    description: Lists all available warps.
+    aliases:
+      - warps
+  warp:
+    description: Teleports you to the specified warp.
+
+  add-home:
+    description: Sets a home at your current location.
+    aliases:
+      - set-home
+  delete-home:
+    description: Deletes an existing home.
+    aliases:
+      - remove-home
+  list-homes:
+    description: Lists all your homes.
+    aliases:
+      - homes
+  home:
+    description: Teleports you to the specified home.
