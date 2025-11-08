@@ -6,12 +6,10 @@ author: domi-btnr
 
 commands:
   add-warp:
-    permission: blink.warps.add
     description: Adds a new warp at your current location.
     aliases:
       - set-warp
   delete-warp:
-    permission: blink.warps.delete
     description: Deletes an existing warp.
     aliases:
       - remove-warp
